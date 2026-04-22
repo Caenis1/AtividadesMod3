@@ -1,0 +1,5 @@
+A solução recursiva da série de Fibonacci possui complexidade de tempo exponencial, O(2ⁿ), pois realiza diversas chamadas repetidas para os mesmos valores, gerando uma grande quantidade de cálculos redundantes. Isso torna essa abordagem ineficiente para valores maiores de n.
+
+Por outro lado, a solução utilizando programação dinâmica possui complexidade de tempo linear, O(n), pois armazena os resultados já calculados e evita a recomputação de subproblemas. Dessa forma, cada valor é calculado apenas uma vez.
+
+A programação dinâmica é melhor porque elimina a sobreposição de subproblemas, reduzindo significativamente o número de operações necessárias e tornando o algoritmo muito mais eficiente e escalável.
